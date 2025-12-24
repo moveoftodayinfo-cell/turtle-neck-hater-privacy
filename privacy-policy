@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Turtle Neck Hater</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #000080;
+            border-bottom: 3px solid #000080;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #333;
+            margin-top: 30px;
+        }
+        .highlight {
+            background: #fff3cd;
+            padding: 15px;
+            border-left: 4px solid #ffc107;
+            margin: 20px 0;
+        }
+        .contact {
+            background: #e3f2fd;
+            padding: 15px;
+            border-radius: 5px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Privacy Policy for Turtle Neck Hater</h1>
+        <p><strong>Last Updated:</strong> December 24, 2024</p>
+
+        <div class="highlight">
+            <strong>TL;DR:</strong> We don't collect, store, or transmit any of your personal data. Your camera feed is processed locally on your device only.
+        </div>
+
+        <h2>1. Information We Collect</h2>
+        <p><strong>We collect ZERO personal information.</strong></p>
+        <ul>
+            <li>No account registration required</li>
+            <li>No personal data collected</li>
+            <li>No tracking or analytics</li>
+            <li>No cookies</li>
+        </ul>
+
+        <h2>2. Camera Access</h2>
+        <p>Turtle Neck Hater requires camera access to monitor your posture. Here's what you need to know:</p>
+        <ul>
+            <li><strong>Local Processing Only:</strong> All video processing happens on your device</li>
+            <li><strong>No Recording:</strong> Video is not recorded or saved</li>
+            <li><strong>No Transmission:</strong> Camera feed never leaves your computer</li>
+            <li><strong>Screenshot Storage:</strong> Mugshots are saved locally in your Downloads folder only</li>
+        </ul>
+
+        <h2>3. Data Storage</h2>
+        <p>The extension stores the following data <strong>locally on your device only:</strong></p>
+        <ul>
+            <li>Your language preference (English/Korean)</li>
+            <li>Settings (sound enabled, screenshot enabled)</li>
+            <li>Daily statistics (arrest count, max distance)</li>
+            <li>Mugshot gallery (up to 20 images, stored in browser local storage)</li>
+        </ul>
+        <p><strong>This data never leaves your device.</strong></p>
+
+        <h2>4. Third-Party Services</h2>
+        <p>We do not use any third-party services, analytics, or tracking tools.</p>
+
+        <h2>5. Data Security</h2>
+        <p>Since we don't collect or transmit any data, there's nothing to secure on our end. All your data stays on your device and is protected by your device's security measures.</p>
+
+        <h2>6. Your Rights</h2>
+        <p>You have complete control over your data:</p>
+        <ul>
+            <li>All data is stored locally and can be deleted by uninstalling the extension</li>
+            <li>You can clear the gallery at any time using the "Clear All" button</li>
+            <li>You can disable camera access in your browser settings</li>
+        </ul>
+
+        <h2>7. Children's Privacy</h2>
+        <p>This extension does not knowingly collect any information from anyone, including children under 13.</p>
+
+        <h2>8. Changes to This Policy</h2>
+        <p>We may update this privacy policy from time to time. We will notify users of any changes by updating the "Last Updated" date.</p>
+
+        <h2>9. Open Source</h2>
+        <p>This extension's code can be reviewed by examining the extension files. We believe in transparency.</p>
+
+        <div class="contact">
+            <h2>10. Contact Us</h2>
+            <p>If you have any questions about this Privacy Policy, please contact us:</p>
+            <ul>
+                <li><strong>Instagram:</strong> <a href="https://www.instagram.com/moveoftoday/">@moveoftoday</a></li>
+                <li><strong>Extension Name:</strong> Turtle Neck Hater</li>
+            </ul>
+        </div>
+
+        <hr style="margin: 40px 0; border: none; border-top: 1px solid #ddd;">
+        
+        <p style="text-align: center; color: #666; font-size: 14px;">
+            Made with ♥ by <a href="https://www.instagram.com/moveoftoday/" style="color: #000080;">moveoftoday</a>
+        </p>
+    </div>
+</body>
+</html>
